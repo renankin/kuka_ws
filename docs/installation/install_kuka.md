@@ -73,8 +73,8 @@ Clone KUKA ROS2 repositories.
 
 ```bash
 cd ~/ros2_ws/src
-git clone https://github.com/kroshu/kuka_drivers.git
-vcs import < kuka_drivers/upstream.repos
+git clone --recurse-submodules https://github.com/kroshu/kuka_drivers.git
+vcs import --recursive < kuka_drivers/upstream.repos
 ```
 
 Install dependencies using `rosdep`.
