@@ -5,7 +5,7 @@ Follow the guides include in the `docs` folder to check how to install and use R
 We can create a build from docker by running:
 
 ```bash
-docker build --platform linux/arm64 -t ros-jazzy-desktop-arm64 .
+docker build --platform linux/arm64 -t ros-jazzy-desktop .
 ```
 
 This will create a new build from docker.
@@ -13,8 +13,7 @@ This will create a new build from docker.
 Start the container and publish the noVNC port to your Mac's localhost:
 
 ```bash
-docker run --rm -it --name kuka-desktop \
-  -p 127.0.0.1:6080:6080 ros-jazzy-desktop-arm64
+docker run -it -p 127.0.0.1:6080:6080 ros-jazzy-desktop
 ```
 
 Open http://localhost:6080/vnc.html and click Connect. The container starts a

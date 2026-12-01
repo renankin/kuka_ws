@@ -5,7 +5,7 @@ RUN apt-get update && apt-get upgrade -y
 RUN apt-get install -y ros-jazzy-desktop
 
 # Install noVNC
-RUN apt-get install -y tigervnc-standalone-server novnc websockify openbox supervisor
+RUN apt-get install -y tigervnc-standalone-server novnc websockify openbox supervisor xterm
 ENV DISPLAY=:1
 ENV LIBGL_ALWAYS_SOFTWARE=1
 COPY supervisord.conf /etc/supervisor/conf.d/desktop.conf
