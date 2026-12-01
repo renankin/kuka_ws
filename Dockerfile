@@ -18,4 +18,3 @@ RUN vcs import --recursive < kuka_drivers/upstream.repos
 WORKDIR /root/ros2_ws
 RUN rosdep update
 RUN rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
-RUN . /opt/ros/jazzy/setup.sh && colcon build
