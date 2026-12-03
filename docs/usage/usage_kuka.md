@@ -1,4 +1,4 @@
-## Connect with KUKA driver via RSI
+## Connect with KUKA driver via RSI (actual hardware)
 
 We first need to launch the `kuka_rsi_driver`:
 
@@ -23,7 +23,7 @@ After we activate the controller, we need to run the RSI Program in the robot, f
 
 After that, the robot and ROS 2 will start to exchange data.
 
-## Start visualisation from robot using RSI simulator
+## Connect with KUKA driver via RSI (simulation)
 
 To start the visualisation of the robot with RVIZ we can first start the `kuka_rsi_driver`:
 
@@ -45,3 +45,13 @@ For this to work we also need to activate the `robot_manager` to start all nodes
 ros2 lifecycle set robot_manager configure
 ros2 lifecycle set robot_manager activate
 ```
+
+## Start moveit planning
+
+To start a moving planning session with moveit:
+
+```bash
+ros2 launch kuka_kr_moveit_config moveit_planning_fake_hardware.launch.py robot_model:=kr20_r1810_2 robot_family:=cybertech
+```
+
+
