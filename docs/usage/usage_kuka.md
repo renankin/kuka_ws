@@ -55,3 +55,20 @@ ros2 launch kuka_kr_moveit_config moveit_planning_fake_hardware.launch.py robot_
 ```
 
 
+## Testing examples from KUKA `move_it` package (using fake hardware)
+
+For running the examples provided by the `moveit_example` package we need to use one of the LBR iisy cobots.
+
+We first launch a `move_it` configuration session with a fake hardware:
+
+```bash
+ros2 launch kuka_lbr_iisy_moveit_config moveit_planning_fake_hardware.launch.py
+```
+
+Then in another terminal we can run one of the pre-defined examples. For example, this one can reproduce a depalletize operation:
+
+```bash
+ros2 run moveit_example moveit_depalletizing_example
+```
+
+The terminal will ask to press "Next" in the `RvizVisualToolGui` tab.
