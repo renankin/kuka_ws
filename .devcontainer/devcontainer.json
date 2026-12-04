@@ -1,0 +1,16 @@
+{
+  "name": "kuka_ws",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "overrideCommand": false,
+  "forwardPorts": [6080],
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "remote.autoForwardPorts": false
+      }
+      }
+  }
+}
