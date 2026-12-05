@@ -8,8 +8,8 @@ RUN apt-get install -y ros-jazzy-desktop
 RUN apt-get install -y tigervnc-standalone-server novnc websockify openbox supervisor xterm
 ENV DISPLAY=:1
 ENV LIBGL_ALWAYS_SOFTWARE=1
-COPY supervisord.conf /etc/supervisor/conf.d/desktop.conf
-CMD ["supervisord", "-c", "/etc/supervisor/conf.d/desktop.conf"]
+COPY .devcontainer/supervisord.conf /etc/supervisor/conf.d/desktop.conf
+CMD ["/usr/bin/supervisord", "-n", "-c", "/etc/supervisor/conf.d/desktop.conf"]
 
 # Install kuka_drivers, kuka_robot_descriptions and kuka-external-control-sdk packages
 WORKDIR /root/ros2_ws/src
