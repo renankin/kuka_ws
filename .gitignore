@@ -1,1 +1,8 @@
 .DS_Store
+build
+install
+log
+src/examples
+src/kuka_drivers
+src/kuka-external-control-sdk
+src/kuka_robot_descriptions

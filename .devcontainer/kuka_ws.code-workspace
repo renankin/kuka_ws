@@ -1,6 +1,0 @@
-{
-  "folders": [
-    {"name":"ros2_ws", "path": "/root/ros2_ws" },
-    {"name":"kuka_ws", "path": "/workspaces/kuka_ws" }
-  ]
-}

@@ -12,7 +12,7 @@ COPY .devcontainer/supervisord.conf /etc/supervisor/conf.d/desktop.conf
 CMD ["/usr/bin/supervisord", "-n", "-c", "/etc/supervisor/conf.d/desktop.conf"]
 
 # Install kuka_drivers, kuka_robot_descriptions and kuka-external-control-sdk packages
-WORKDIR /root/ros2_ws/src
+WORKDIR /workspaces/kuka_ws/src
 RUN git clone --recurse-submodules https://github.com/kroshu/kuka_drivers.git
 RUN vcs import --recursive < kuka_drivers/upstream.repos
 
@@ -20,6 +20,6 @@ RUN vcs import --recursive < kuka_drivers/upstream.repos
 RUN git clone https://github.com/kroshu/examples.git
 
 # Install dependencies for ROS packages
-WORKDIR /root/ros2_ws
+WORKDIR /workspaces/kuka_ws
 RUN rosdep update
 RUN rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
