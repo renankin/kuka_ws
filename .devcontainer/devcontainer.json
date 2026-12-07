@@ -12,5 +12,6 @@
         "remote.autoForwardPorts": false
       }
       }
-  }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh"
 }
