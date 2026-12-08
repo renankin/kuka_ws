@@ -6,12 +6,24 @@
   },
   "overrideCommand": false,
   "forwardPorts": [6080],
+  "postCreateCommand": "bash .devcontainer/setup.sh",
   "customizations": {
     "vscode": {
       "settings": {
         "remote.autoForwardPorts": false
+      },
+      "extensions": [
+        "ms-vscode.cpptools-extension-pack",
+        "ms-azuretools.vscode-containers",
+        "ms-azuretools.vscode-docker",
+        "ms-python.python",
+        "charliermarsh.ruff",
+        "redhat.vscode-xml",
+        "mechatroner.rainbow-csv",
+        "ms-vscode.vscode-chat-customizations-evaluations",
+        "streetsidesoftware.code-spell-checker",
+        "esbenp.prettier-vscode"
+      ]
       }
-      }
-  },
-  "postCreateCommand": "bash .devcontainer/setup.sh"
+  }
 }
