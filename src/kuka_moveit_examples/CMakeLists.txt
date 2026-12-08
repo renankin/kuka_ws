@@ -9,6 +9,7 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(moveit_ros_planning_interface REQUIRED)
 find_package(rclcpp REQUIRED)
+find_package(moveit_example REQUIRED)
 
 add_executable(moveit_weld_line src/moveit_weld_line.cpp)
 target_include_directories(moveit_weld_line PUBLIC
@@ -19,6 +20,7 @@ ament_target_dependencies(
   moveit_weld_line
   "moveit_ros_planning_interface"
   "rclcpp"
+  moveit_example
 )
 
 install(TARGETS moveit_weld_line
